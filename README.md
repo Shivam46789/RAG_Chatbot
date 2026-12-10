@@ -4,6 +4,10 @@ An intelligent Document Question & Answer chatbot that allows users to upload PD
 
 The project uses Retrieval-Augmented Generation (RAG) to retrieve relevant information from uploaded documents and generate accurate, context-aware answers.
 
+
+https://github.com/Shivam46789/RAG_Chatbot/issues/1#issue-6920623597
+
+
 ## 🚀 Features
 
 - 📄 Upload multiple PDF documents
